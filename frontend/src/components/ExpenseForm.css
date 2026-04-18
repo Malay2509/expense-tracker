@@ -1,0 +1,72 @@
+/* ExpenseForm.css — styles scoped to the Add Expense form */
+
+.expense-form-card {
+  margin-bottom: 24px;
+}
+
+.form-heading {
+  font-size:     18px;
+  font-weight:   700;
+  margin-bottom: 16px;
+  color:         var(--color-text);
+}
+
+/* Vertically stack label + input pairs */
+.field-group {
+  display:        flex;
+  flex-direction: column;
+  gap:            5px;
+  margin-bottom:  14px;
+}
+
+.field-group label {
+  font-size:   13px;
+  font-weight: 600;
+  color:       var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.field-group input,
+.field-group select {
+  padding:       9px 12px;
+  border:        1px solid var(--color-border);
+  border-radius: var(--radius);
+  font-family:   var(--font);
+  font-size:     14px;
+  color:         var(--color-text);
+  background:    #fafafa;
+  transition:    border-color 0.15s ease, box-shadow 0.15s ease;
+  outline:       none;
+}
+
+.field-group input:focus,
+.field-group select:focus {
+  border-color: var(--color-primary);
+  box-shadow:   0 0 0 3px rgba(79,70,229,0.12);
+  background:   #fff;
+}
+
+/* Red border on invalid fields */
+.input-error {
+  border-color: var(--color-danger) !important;
+}
+
+.field-error {
+  font-size:  12px;
+  color:      var(--color-danger);
+  font-weight: 500;
+}
+
+.submit-btn {
+  width:      100%;
+  justify-content: center;
+  margin-top: 6px;
+  padding:    11px;
+  font-size:  15px;
+}
+
+/* Space the alert banners away from the form */
+.alert {
+  margin-bottom: 14px;
+}

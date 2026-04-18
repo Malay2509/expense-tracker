@@ -1,0 +1,49 @@
+/* App.css — layout and header styles */
+
+/* --- Page layout: centred column --- */
+.app-layout {
+  min-height:     100vh;
+  display:        flex;
+  flex-direction: column;
+}
+
+.app-main {
+  flex:       1;
+  width:      100%;
+  max-width:  760px;
+  margin:     0 auto;
+  padding:    24px 16px 48px;
+}
+
+/* --- Header --- */
+.app-header {
+  background:    var(--color-primary);
+  padding:       20px 16px;
+  color:         #fff;
+}
+
+.header-inner {
+  display:     flex;
+  align-items: center;
+  gap:         16px;
+  max-width:   760px;
+  margin:      0 auto;
+}
+
+.header-icon {
+  font-size:   36px;
+  line-height: 1;
+}
+
+.app-title {
+  font-size:   22px;
+  font-weight: 700;
+  margin:      0;
+  line-height: 1.2;
+}
+
+.app-subtitle {
+  font-size:   13px;
+  opacity:     0.8;
+  margin:      2px 0 0;
+}

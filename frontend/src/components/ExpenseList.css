@@ -1,0 +1,96 @@
+/* ExpenseList.css — styles scoped to the expense table */
+
+/* --- Loading state --- */
+.list-loading {
+  display:         flex;
+  flex-direction:  column;
+  align-items:     center;
+  gap:             12px;
+  padding:         24px 0;
+}
+.loading-text { color: var(--color-text-muted); font-size: 14px; }
+
+/* --- Error hint below the alert banner --- */
+.error-hint {
+  margin-top: 8px;
+  font-size:  13px;
+  color:      var(--color-text-muted);
+}
+
+/* --- Empty state --- */
+.empty-state {
+  text-align: center;
+  padding:    40px 24px;
+}
+.empty-icon    { font-size: 40px; margin-bottom: 8px; }
+.empty-message { color: var(--color-text-muted); font-size: 15px; }
+
+/* --- List header (title + total badge) --- */
+.list-header {
+  display:         flex;
+  justify-content: space-between;
+  align-items:     center;
+  margin-bottom:   16px;
+}
+.list-heading {
+  font-size:   18px;
+  font-weight: 700;
+}
+.total-badge {
+  background:    #eef2ff;
+  color:         var(--color-primary);
+  border:        1px solid #c7d2fe;
+  border-radius: 20px;
+  padding:       4px 14px;
+  font-size:     13px;
+  font-weight:   600;
+}
+
+/* --- Responsive table wrapper --- */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+/* --- Table --- */
+.expense-table {
+  width:           100%;
+  border-collapse: collapse;
+  font-size:       14px;
+}
+
+.expense-table th {
+  text-align:     left;
+  padding:        10px 12px;
+  font-size:      12px;
+  font-weight:    600;
+  color:          var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom:  2px solid var(--color-border);
+}
+
+.expense-table td {
+  padding:       12px 12px;
+  border-bottom: 1px solid var(--color-border);
+  vertical-align: middle;
+}
+
+.expense-table tbody tr:last-child td { border-bottom: none; }
+
+.expense-table tbody tr:hover { background: #f9fafb; }
+
+/* Column sizing */
+.col-amount { text-align: right; font-weight: 600; }
+.col-action { text-align: center; }
+.col-date   { color: var(--color-text-muted); white-space: nowrap; }
+.col-title  { font-weight: 500; }
+
+/* --- Category colour chip --- */
+.category-badge {
+  display:       inline-block;
+  padding:       3px 10px;
+  border-radius: 20px;
+  font-size:     12px;
+  font-weight:   600;
+  white-space:   nowrap;
+}
